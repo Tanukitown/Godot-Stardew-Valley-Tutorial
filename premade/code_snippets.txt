@@ -1,3 +1,5 @@
+Currently here: https://youtu.be/jIKuiUdCsuo?si=x5I5LGU4FBytsgQc&t=8031
+
 # level 
 const MACHINE_PREVIEW_TEXTURES = {
 	Enum.Machine.SPRINKLER: {'texture':preload("res://graphics/icons/sprinkler.png"), 'offset': Vector2i(0,0)},
